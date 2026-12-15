@@ -6,4 +6,4 @@ rasterio
 torch
 torchvision
 segmentation-models-pytorch
-opencv-python
+opencv-python-headless
