@@ -1,3 +1,64 @@
+[theme]
+base = "light"
+primaryColor = "#0066CC"
+backgroundColor = "#FAFBFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1A1F2E"
+linkColor = "#0066CC"
+codeTextColor = "#E01E5A"
+codeBackgroundColor = "#F3F4F6"
+borderColor = "#E1E4E8"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "0.875rem"
+codeFontWeight = 400
+headingFontSizes = ["32px", "24px", "20px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "2.25rem"
+metricValueFontWeight = 700
+baseRadius = "8px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#0066CC", "#00A859", "#E67E22", "#E74C3C", "#8E44AD", "#2C3E50", "#16A085"]
+chartSequentialColors = ["#E8F4FD", "#D1E8FC", "#A3D0F9", "#74B8F6", "#45A0F3", "#1A88E0", "#0066CC", "#004FA3", "#00356B", "#001D33"]
+chartDivergingColors = ["#67001F", "#B2182B", "#D6604D", "#F4A582", "#FDDBC7", "#D1E5F0", "#92C5DE", "#4393C3", "#2166AC", "#053061"]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4F6"
+textColor = "#1A1F2E"
+codeBackgroundColor = "#F3F4F6"
+codeTextColor = "#E01E5A"
+borderColor = "#E1E4E8"
+primaryColor = "#0066CC"
+linkColor = "#0066CC"
+
+[theme.dark]
+primaryColor = "#4DA3FF"
+backgroundColor = "#0D1117"
+secondaryBackgroundColor = "#161B22"
+textColor = "#E6EDF3"
+linkColor = "#4DA3FF"
+codeTextColor = "#F78166"
+codeBackgroundColor = "#21262D"
+borderColor = "#30363D"
+
+[theme.dark.sidebar]
+backgroundColor = "#0D1117"
+secondaryBackgroundColor = "#161B22"
+textColor = "#E6EDF3"
+codeBackgroundColor = "#21262D"
+codeTextColor = "#F78166"
+borderColor = "#30363D"
+primaryColor = "#4DA3FF"
+linkColor = "#4DA3FF"
+
 [server]
 headless = true
 address = "0.0.0.0"
